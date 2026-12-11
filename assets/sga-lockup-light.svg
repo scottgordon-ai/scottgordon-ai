@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 112" fill="none">
+  <defs>
+    <linearGradient id="sgaBg" x1="8" y1="8" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141422"/>
+      <stop offset="100%" stop-color="#09090d"/>
+    </linearGradient>
+    <linearGradient id="sgaGrad" x1="18" y1="18" x2="94" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="52%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="96" height="96" rx="22" fill="url(#sgaBg)"/>
+  <path d="M56 22L84 38V72L56 88L28 72V38L56 22Z" stroke="#818cf8" stroke-width="2.8" stroke-linejoin="round" opacity="0.35"/>
+  <path d="M34 42L56 29L78 42L56 55L34 42Z" fill="#6366f1" fill-opacity="0.25" stroke="#818cf8" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M34 57L56 70L78 57" stroke="#38bdf8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 70L56 83L78 70" stroke="#10b981" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="56" cy="42" r="4" fill="#ffffff"/>
+  <text x="124" y="54" fill="#09090b" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6">Scott Gordon Advisory</text>
+  <text x="125" y="79" fill="url(#sgaGrad)" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="1.4">AI GOVERNANCE  •  CLOUD-NATIVE ARCHITECTURE</text>
+</svg>
