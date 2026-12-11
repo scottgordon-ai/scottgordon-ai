@@ -11,7 +11,7 @@
 # Scott Gordon
 
 **Principal Advisor · Fractional AI Governance & Cloud-Native Architect**  
-Greater Boston, MA (Remote) · [scottgordon.ai](https://scottgordon.ai) · [LinkedIn](https://www.linkedin.com/in/scott-gordon-advisory/) · [Credly](https://www.credly.com/users/scott-gordon.1dfe2f10/badges#credly) · [Book a 20-Min Fit Call](https://calendar.app.google/sXnXpsqJErrw3QUD9) · [scott@scottgordon.ai](mailto:scott@scottgordon.ai)
+Greater Boston, MA (Remote) · [scottgordon.ai](https://scottgordon.ai) · [LinkedIn](https://www.linkedin.com/in/scottgordon-ai/) · [Credly](https://www.credly.com/users/scott-gordon.1dfe2f10/badges#credly) · [Book a 20-Min Fit Call](https://calendar.app.google/sXnXpsqJErrw3QUD9) · [scott@scottgordon.ai](mailto:scott@scottgordon.ai)
 
 ---
 
