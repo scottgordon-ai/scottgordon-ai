@@ -3,21 +3,21 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/sga-lockup-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/sga-lockup-light.svg">
-      <img alt="Scott Gordon Advisory — Fractional AI Governance & Cloud-Native Architecture" src="./assets/sga-lockup-light.svg" height="44">
+      <img alt="Scott Gordon Advisory | Independent AI Governance & Cloud-Native Architecture" src="./assets/sga-lockup-light.svg" height="44">
     </picture>
   </a>
 </p>
 
 # Scott Gordon
 
-**Principal Advisor · Fractional AI Governance & Cloud-Native Architect**  
-Greater Boston, MA (Remote) · [scottgordon.ai](https://scottgordon.ai) · [LinkedIn](https://www.linkedin.com/in/scottgordon-ai/) · [Credly](https://www.credly.com/users/scott-gordon.1dfe2f10/badges#credly) · [Book a 20-Min Fit Call](https://calendar.app.google/sXnXpsqJErrw3QUD9) · [scott@scottgordon.ai](mailto:scott@scottgordon.ai)
+**Principal Advisor · Independent AI Governance & Cloud-Native Architecture**  
+Greater Boston, MA (Remote) · [scottgordon.ai](https://scottgordon.ai) · [LinkedIn](https://www.linkedin.com/in/scottgordon-ai/) · [Credly](https://www.credly.com/users/scott-gordon.1dfe2f10/badges#credly) · [Book a 20-Min Architecture Triage](https://calendar.app.google/sXnXpsqJErrw3QUD9) · [scott@scottgordon.ai](mailto:scott@scottgordon.ai)
 
 ---
 
-### Principal-Level AI Governance & Cloud-Native Architecture — Without Full-Time Overhead
+### Independent Judgment for Production AI. Before Your Next Audit, Deal, or Board Review.
 
-Through **[Scott Gordon Advisory](https://scottgordon.ai)**, I partner with mid-market, regulated, and growth-stage engineering teams to deploy production AI on hardened cloud foundations—combining scalable **AWS & Azure** architecture, strict **least-privilege IAM**, empirical **RAG & eval rigor**, and audit-ready compliance.
+AI makes writing code and policies cheap. It does not make them safe to ship. Through **[Scott Gordon Advisory](https://scottgordon.ai)**, I give CTOs, CISOs, and regulated engineering teams a **vendor-neutral principal** to pressure-test architecture, harden IAM, and own the call on what goes to production.
 
 | Pillar | Core Focus |
 | :--- | :--- |
@@ -29,17 +29,18 @@ Through **[Scott Gordon Advisory](https://scottgordon.ai)**, I partner with mid-
 
 ### Delivery Background
 
-- **Cloud-Native Platforms** — Former Platform Engineer at **Slalom Consulting**, architecting enterprise AWS/Azure Kubernetes platforms, modular Terraform/IaC standards, and automated CI/CD guardrails.
-- **Hardened Systems & IAM** — Former GovCon Systems Engineer at **VivSoft**, engineering hardened enterprise baselines, workload isolation, secret management, and audit-ready federal compliance controls.
-- **AI Enablement & Governance** — Former AI Instructor at **Visible Edge Institute**, translating cloud-native AI and production RAG patterns into practical engineering governance standards.
+- **Cloud-Native Platforms:** Former Platform Engineer at **Slalom Consulting**, architecting enterprise AWS/Azure Kubernetes platforms, modular Terraform/IaC standards, and automated CI/CD guardrails.
+- **Hardened Systems & IAM:** Former GovCon Systems Engineer at **VivSoft**, engineering hardened enterprise baselines, workload isolation, secret management, and audit-ready federal compliance controls.
+- **AI Enablement & Governance:** Former AI Instructor at **Visible Edge Institute**, translating cloud-native AI and production RAG patterns into practical engineering governance standards.
 
 ---
 
-### Working Together
+### Principal Advisory Engagements
 
 | Engagement | Format | Scope |
 | :--- | :--- | :--- |
-| **[2-Week AI & Cloud-Native Diagnostic](https://scottgordon.ai)** | Fixed-Scope · 2 Weeks | Cloud & IAM posture audit, LLM/RAG data-leakage risk scan, eval & token unit-economics benchmark, prioritized 90-day roadmap, and executive readout. |
-| **[Fractional AI & Cloud-Native Architect](https://scottgordon.ai)** | Monthly Advisory · 24-hr Async SLA | Weekly leadership sync, 24-hr async Terraform/IAM/RAG design & PR reviews, AI vendor/model-routing governance, and team workshops. |
+| **[2-Week AI & Cloud-Native Diagnostic](https://scottgordon.ai)** | $6,500 fixed · 2 Weeks | A two-week go/no-go verdict uncovering IAM blind spots, RAG data-leakage risks, and platform bottlenecks, ending in a live 60-minute executive decision session. |
+| **[Fractional AI & Cloud-Native Architect](https://scottgordon.ai)** | $4,500/mo · Remote | The cross-functional bridge between your staff engineers, your CISO, and your executive team, with no junior handoff (weekly sync + 24-hr async PR/design review SLA). |
+| **[Executive AI Governance Advisory](https://scottgordon.ai)** | $2,000/mo · Bi-Weekly | Principal judgment on call when the board, counsel, or an enterprise buyer asks a hard question about AI risk. |
 
-> **Currently accepting 2 new diagnostic engagements** · 100% remote, advisory-only · [Schedule a 20-Minute Fit Call →](https://calendar.app.google/sXnXpsqJErrw3QUD9)
+> **Principal-only · Vendor-neutral · Currently accepting 2 new diagnostic engagements** · [Schedule a 20-Minute Architecture Triage →](https://calendar.app.google/sXnXpsqJErrw3QUD9)
