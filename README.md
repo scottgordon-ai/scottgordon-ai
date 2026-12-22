@@ -3,29 +3,42 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/sga-lockup-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/sga-lockup-light.svg">
-      <img alt="Scott Gordon Advisory | Independent AI Governance & Cloud-Native Architecture" src="./assets/sga-lockup-light.svg" height="44">
+      <img alt="Scott Gordon: Technical Architecture & AI Systems Lab" src="./assets/sga-lockup-light.svg" height="44">
     </picture>
   </a>
 </p>
 
 # Scott Gordon
 
-**Principal Advisor · Independent AI Governance & Cloud-Native Architecture**  
-Greater Boston, MA (Remote) · [scottgordon.ai](https://scottgordon.ai) · [LinkedIn](https://www.linkedin.com/in/scottgordon-ai/) · [Credly](https://www.credly.com/users/scott-gordon.1dfe2f10/badges#credly) · [Book a 20-Min Architecture Triage](https://calendar.app.google/sXnXpsqJErrw3QUD9) · [scott@scottgordon.ai](mailto:scott@scottgordon.ai)
+**Technical Architecture & AI Systems Lab · Founder, [forge-athletic.app](https://forge-athletic.app)**  
+Greater Boston, MA (Remote) · [scottgordon.ai](https://scottgordon.ai) · [LinkedIn](https://www.linkedin.com/in/scottgordon-ai/) · [Credly](https://www.credly.com/users/scott-gordon.1dfe2f10/badges#credly) · [scott@scottgordon.ai](mailto:scott@scottgordon.ai)
 
 ---
 
-### Independent Judgment for Production AI. Before Your Next Audit, Deal, or Board Review.
+### Production Automations Built Inside a Real Business, Not Slide Decks
 
-AI makes writing code and policies cheap. It does not make them safe to ship. Through **[Scott Gordon Advisory](https://scottgordon.ai)**, I give CTOs, CISOs, and regulated engineering teams a **vendor-neutral principal** to pressure-test architecture, harden IAM, and own the call on what goes to production.
+I run **[forge-athletic.app](https://forge-athletic.app)** as my primary revenue business and live testbed for lean web architecture, automated client operations, AI-assisted workflows, and risk-aware security controls. Every automation documented here is running in production today.
 
-| Pillar | Core Focus |
+---
+
+### Live Proof of Work: [forge-athletic.app](https://forge-athletic.app)
+
+How I structure a **25–30 client remote coaching business** to run in **under 8 hours/week** of delivery with zero dropped onboarding steps:
+
+| Layer | Stack & Production Implementation |
 | :--- | :--- |
-| **01 · Cloud-Native Architecture** | AWS & Azure · Kubernetes · Terraform / IaC · Repeatable CI/CD Guardrails |
-| **02 · Hardened Systems & IAM** | Least-Privilege Identity Boundaries · PII Zero-Retention · SOC 2 & GovCon Compliance Readiness |
-| **03 · AI Enablement & Governance** | Production RAG & Structured-Output Evals · LLM FinOps · AI Vendor & Shadow AI Controls |
+| **Edge & Web Layer** | `Cloudflare Pages` + `Vercel` + `Next.js` + `TypeScript` with strict CSP headers, rate-limited API validation (`zod`), and clean edge redirects for retired routes. |
+| **Lifecycle Messaging** | `Twilio SMS` (`+14132421180`, encrypted Cloudflare Pages Secrets) + `Resend` email powering automated T+0 intake confirmation, setup tips, and conditional onboarding nudges. |
+| **AI Operations Layer** | `Gemini API` workflow acceleration for structuring check-in notes, standardizing exercise swap-library docs, and summarizing intakes without removing human coaching judgment. |
+| **Delivery & Billing** | `Everfit Pro` custom-branded client app (16 flagship 4-week NASM OPT programs, 68 workouts, native PAR-Q+ forms, 4-week Autoflows) + `Stripe` self-service recurring billing. |
 
 ---
+
+### Operational Discipline, Risk & Security Foundation
+
+- **Risk Professionals Certification Coursework (Oct-Dec 2026):** Governance mindset, operational controls, and documented risk posture applied directly to live systems.
+- **TCM Security PNPT Coursework:** Penetration-testing mindset, least-privilege architecture, secret hygiene, and defensive hardening.
+- **Production Stack:** Cloudflare · Vercel · Twilio SMS · Gemini API · Next.js · TypeScript · Stripe · Resend.
 
 ### Delivery Background
 
@@ -35,12 +48,8 @@ AI makes writing code and policies cheap. It does not make them safe to ship. Th
 
 ---
 
-### Principal Advisory Engagements
+### Selective Availability (Application / Waitlist Only)
 
-| Engagement | Format | Scope |
-| :--- | :--- | :--- |
-| **[2-Week AI & Cloud-Native Diagnostic](https://scottgordon.ai)** | $6,500 fixed · 2 Weeks | A two-week go/no-go verdict uncovering IAM blind spots, RAG data-leakage risks, and platform bottlenecks, ending in a live 60-minute executive decision session. |
-| **[Fractional AI & Cloud-Native Architect](https://scottgordon.ai)** | $4,500/mo · Remote | The cross-functional bridge between your staff engineers, your CISO, and your executive team, with no junior handoff (weekly sync + 24-hr async PR/design review SLA). |
-| **[Executive AI Governance Advisory](https://scottgordon.ai)** | $2,000/mo · Bi-Weekly | Principal judgment on call when the board, counsel, or an enterprise buyer asks a hard question about AI risk. |
-
-> **Principal-only · Vendor-neutral · Currently accepting 2 new diagnostic engagements** · [Schedule a 20-Minute Architecture Triage →](https://calendar.app.google/sXnXpsqJErrw3QUD9)
+> **Taking 1-2 advisory or automation builds per quarter.**  
+> Most of my week is dedicated to growing [forge-athletic.app](https://forge-athletic.app). Inbound applications for lean automation architecture, risk-aware AI workflow integration, or operational bottleneck teardowns are reviewed once weekly on Friday afternoons.  
+> [Request a Quarterly Slot on scottgordon.ai →](https://scottgordon.ai) · [Email scott@scottgordon.ai](mailto:scott@scottgordon.ai)
